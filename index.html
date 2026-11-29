@@ -91,6 +91,9 @@ nav a{text-decoration:none;opacity:.9}nav a:hover{opacity:1;color:var(--glass)}
 .trip .hrs small{font-size:18px;color:#fff;margin-left:4px}
 .trip p{margin:0;color:#d7e9ee}
 .trip ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.trip .go{margin-top:18px;font-weight:800;color:var(--sun)}
+.trip:hover .go{text-decoration:underline}
+.bookbtns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px}
 .trip li{font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(70,212,200,.18);color:var(--glass)}
 
 /* fleet */
@@ -195,28 +198,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section class="band" id="trips"><div class="wrap">
   <span class="eyebrow rv">Pick your adventure</span>
   <h2 class="rv">Three ways to chase tuna</h2>
-  <p class="lede rv">From a 12-hour run offshore to a full night anchored on the canyon edge. Tell us your group and your dates and we'll put you on the right trip.</p>
+  <p class="lede rv">From a 12-hour run offshore to a full night anchored on the canyon edge. Tell us your group and your dates and we'll put you on the right trip. Want a shorter day? <a href="https://api.leadconnectorhq.com/widget/bookings/half_day_booking" target="_blank" rel="noopener" style="color:var(--glass);font-weight:700">Book an inshore trip</a>.</p>
   <div class="trips">
-    <a class="trip rv" href="#book">
+    <a class="trip rv" href="https://api.leadconnectorhq.com/widget/bookings/half_day_bookingj2hmmt" target="_blank" rel="noopener">
       <img src="https://overundercharters.com/wp-content/uploads/2023/06/68378686-E5AB-4F12-BDD6-B2C9099EE7A7.png" alt="Tuna caught on a jig" loading="lazy">
       <span class="hrs">12<small>HRS</small></span>
       <h3>12-hour tuna trip</h3>
       <p>Wheels up around 4 a.m. and run 40 to 55 miles offshore to fish 30 to 50 fathoms. Troll, chunk or jig for tuna and be back that afternoon.</p>
       <ul><li>Bluefin</li><li>Yellowfin</li><li>Starts late June</li></ul>
+      <span class="go">Check dates &amp; book &rarr;</span>
     </a>
-    <a class="trip rv" href="#book">
+    <a class="trip rv" href="https://api.leadconnectorhq.com/widget/bookings/half_day_bookingj2hmmt" target="_blank" rel="noopener">
       <img src="https://overundercharters.com/wp-content/uploads/2023/06/11E6DB47-1AA6-4134-82BE-B58B3C217624.png" alt="Yellowfin tuna on deck" loading="lazy">
       <span class="hrs">15<small>HRS</small></span>
       <h3>15-hour canyon trip</h3>
       <p>Leave at 2 a.m., reach the canyons by daybreak and troll all day from the Lindenkohl to Poormans. Home around 5 p.m.</p>
       <ul><li>Yellowfin</li><li>Bigeye</li><li>Mahi</li><li>Marlin</li></ul>
+      <span class="go">Check dates &amp; book &rarr;</span>
     </a>
-    <a class="trip rv" href="#book">
+    <a class="trip rv" href="https://api.leadconnectorhq.com/widget/bookings/half_day_bookingj2hmmt" target="_blank" rel="noopener">
       <img src="https://overundercharters.com/wp-content/uploads/2023/06/AD631CA0-C9E6-4D00-8590-9524497AEF49.png" alt="Jumbo bigeye tuna" loading="lazy">
       <span class="hrs">22<small>HRS</small></span>
       <h3>22-hour overnight canyon</h3>
       <p>The ultimate trip. Troll the edge, then anchor over the fish and chunk through the night bite. Sunrise in the canyon is something you never forget.</p>
       <ul><li>Bigeye</li><li>Yellowfin</li><li>Swordfish</li></ul>
+      <span class="go">Check dates &amp; book &rarr;</span>
     </a>
   </div>
 </div></section>
@@ -285,7 +291,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="rv">
     <span class="eyebrow">Dates fill fast in summer</span>
     <h2>Claim your spot on the boat</h2>
-    <p class="lede">Tell us your dates, group size and target species. We reply fast, by text or phone.</p>
+    <p class="lede">Pick your date and book online now, or tell us your dates and group size and we'll get right back to you.</p>
+    <div class="bookbtns">
+      <a class="btn" href="https://api.leadconnectorhq.com/widget/bookings/half_day_bookingj2hmmt" target="_blank" rel="noopener">Book offshore tuna trip</a>
+      <a class="btn ghost" href="https://api.leadconnectorhq.com/widget/bookings/half_day_booking" target="_blank" rel="noopener">Book inshore trip</a>
+    </div>
     <p class="contact"><a href="tel:+18666828862">866-682-8862</a></p>
     <p style="color:var(--soft);margin:0 0 22px">866.OUA.TUNA &middot; <a href="mailto:info@overundercharters.com">info@overundercharters.com</a></p>
     <a class="btn" href="sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>Text us: 609-780-9890</a>
