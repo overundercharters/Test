@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NJ Tuna Charters</title>
+<meta name="description" content="Offshore canyon tuna fishing charters out of South Jersey aboard Low Profile, a 55' custom Carolina sportfisherman. Booked through Over Under Charters.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: salty, confident, plain-spoken; a captain's dock board, not a brochure
+IDEA: the chalkboard trip sheet at the fuel dock: trip, boat, call to book
+PICTURE: dawn offshore, Low Profile running toward the canyon with a tuna breaking water
+COLOUR and TYPE: deep canyon blue field, sea-foam white, sea-glass support, lure-pink accent; Archivo Narrow headings, Archivo body
+LAYOUT: full-bleed scene, trip sheet band, boat band, photo strip, request form, footer
+*/
+:root{color-scheme:light dark;--sea:#06293a;--deep:#041c28;--foam:#f4fbfc;--glass:#3fc9c1;--pink:#ff4f6d;
+--bg:light-dark(#f4fbfc,#041c28);--ink:light-dark(#0b2230,#e8f4f6);--card:light-dark(#ffffff,#0a3245);--line:light-dark(#d6e7ea,#174a5e);--soft:light-dark(#4a6470,#a9c4cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Narrow",Archivo,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;background:var(--pink);color:#fff;border:2px solid var(--pink)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--glass);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--foam);padding:10px max(5vw,16px)}
+header .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{font:700 22px "Archivo Narrow",sans-serif;text-decoration:none;letter-spacing:.5px}
+.logo span{color:var(--glass)}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:15px}
+nav a{text-decoration:none;padding:10px 0}
+.hero{background:var(--sea);color:var(--foam);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:end}
+.hero p{font-size:19px;max-width:34em;color:#cfe6ea}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 clamp(28px,4vw,56px)}
+.scene{width:100%;height:auto;display:block}
+.sheet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.trip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.trip .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--sea);background:var(--glass);border-radius:6px;padding:2px 8px;margin-bottom:12px}
+.trip p{margin:0;color:var(--soft)}
+.boat{background:var(--deep);color:var(--foam)}
+.boat .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.boat p{color:#cfe6ea}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.facts li{border-top:1px solid #1d5468;padding-top:10px;display:flex;justify-content:space-between;gap:16px}
+.facts b{color:var(--glass);font-weight:600;white-space:nowrap}
+.photo{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#0d3a4f;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;font-size:14px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip figure{flex:0 0 min(78%,380px);margin:0;scroll-snap-align:start}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.how div{border-top:3px solid var(--glass);padding-top:14px}
+.how p{margin:.2em 0 0;color:var(--soft)}
+.book{background:var(--sea);color:var(--foam)}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+.book p{color:#cfe6ea}
+.formbox{background:#fff;border-radius:14px;min-height:560px;overflow:hidden}
+.formbox iframe{width:100%;height:620px;border:0;display:block}
+.contact{font-size:20px;font-weight:700;margin:16px 0 4px}
+footer{background:var(--deep);color:#9fbcc5;font-size:14px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.hero .wrap,.boat .wrap,.book .wrap{grid-template-columns:minmax(0,1fr)}.sheet,.how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav{display:none}.hero p{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){.wake{animation:drift 6s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(-14px)}}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">NJ <span>TUNA</span> CHARTERS</a>
+  <nav><a href="#trips">Trips</a><a href="#boat">The boat</a><a href="#photos">Photos</a><a href="#book">Book</a></nav>
+  <a class="btn" href="tel:+18666828862">Call 866-682-8862</a>
+</div></header>
+
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Canyon tuna trips out of South Jersey</h1>
+    <p>Run offshore to the canyons for yellowfin and bigeye aboard Low Profile, a 55' custom Carolina sportfisherman with captain Joe Trainor at the helm. Over Under Charters handles your booking start to finish.</p>
+    <div class="cta"><a class="btn" href="#book">Request a trip</a><a class="btn ghost" href="tel:+18666828862">866.OUA.TUNA</a></div>
+  </div>
+  <svg class="scene" viewBox="0 0 640 400" role="img" aria-label="A sportfishing boat running offshore at dawn while a tuna breaks the surface">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3a52"/><stop offset=".6" stop-color="#f08a6b"/><stop offset="1" stop-color="#ffd29a"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f5068"/><stop offset="1" stop-color="#062332"/></linearGradient>
+      <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9dde3"/></linearGradient>
+      <linearGradient id="fish" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3f6b"/><stop offset=".55" stop-color="#9fb8c8"/><stop offset="1" stop-color="#e9f1f4"/></linearGradient>
+    </defs>
+    <rect width="640" height="240" fill="url(#sky)"/>
+    <circle cx="470" cy="236" r="46" fill="#ffe2a8" opacity=".9"/>
+    <rect y="230" width="640" height="170" fill="url(#sea)"/>
+    <g fill="#ffffff" opacity=".18"><rect x="40" y="262" width="120" height="3" rx="1.5"/><rect x="380" y="250" width="180" height="3" rx="1.5"/><rect x="120" y="330" width="220" height="3" rx="1.5"/><rect x="420" y="360" width="160" height="3" rx="1.5"/></g>
+    <g class="wake"><path d="M120 300 C220 296 300 292 360 286 L360 300 C300 306 220 312 120 312 Z" fill="#ffffff" opacity=".35"/></g>
+    <g transform="translate(330 214)">
+      <path d="M0 64 L210 64 L250 46 L18 46 Z" fill="url(#hull)"/>
+      <path d="M8 64 L206 64 L200 74 L18 74 Z" fill="#0a2a3a"/>
+      <path d="M40 46 L60 18 L160 18 L180 46 Z" fill="#e6f2f5"/>
+      <path d="M70 22 L150 22 L162 40 L62 40 Z" fill="#0a2a3a" opacity=".85"/>
+      <path d="M80 18 L96 -14 L150 -14 L150 18" fill="none" stroke="#e6f2f5" stroke-width="5"/>
+      <rect x="92" y="-22" width="64" height="8" rx="3" fill="#e6f2f5"/>
+      <path d="M30 46 L-18 -40 M40 46 L10 -56" stroke="#cfe0e5" stroke-width="2.5"/>
+      <rect x="18" y="56" width="200" height="3" fill="#3fc9c1"/>
+    </g>
+    <g transform="translate(150 286) rotate(-18)">
+      <path d="M0 0 C30 -26 92 -30 130 -6 L160 -22 L152 4 L164 26 L130 10 C92 32 30 28 0 0 Z" fill="url(#fish)"/>
+      <path d="M54 -18 L70 -46 L82 -16 Z M58 18 L72 36 L80 16 Z" fill="#f2c400"/>
+      <circle cx="20" cy="-4" r="4" fill="#0a1a26"/>
+    </g>
+    <g fill="#ffffff" opacity=".55"><circle cx="130" cy="300" r="5"/><circle cx="116" cy="290" r="3"/><circle cx="300" cy="262" r="4"/><circle cx="104" cy="306" r="2.5"/></g>
+  </svg>
+</div></section>
+
+<section class="band" id="trips"><div class="wrap">
+  <h2>Pick your trip</h2>
+  <p style="color:var(--soft);max-width:40em">Trip length, rates and open dates change with the season. Send a request or call and we'll match you to the right day on the water.</p>
+  <div class="sheet">
+    <div class="trip"><span class="tag">Offshore</span><h3>Canyon tuna</h3><p>The main event. Run to the canyons for yellowfin and bigeye tuna, with mahi and other pelagics along the way.</p></div>
+    <div class="trip"><span class="tag">Offshore</span><h3>Overnight canyon</h3><p>Fish the evening and night bite out in the canyons and stay for first light. Ask about availability.</p></div>
+    <div class="trip"><span class="tag">Travel</span><h3>NC and Bahamas</h3><p>Low Profile also fishes Hatteras and the Bahamas in season. Ask about trips beyond Jersey.</p></div>
+  </div>
+</div></section>
+
+<section class="band boat" id="boat"><div class="wrap">
+  <figure class="photo"><img src="https://njtunacharters.com/wp-content/uploads/sites/16/2023/07/lowprofile_300.jpg" alt="Low Profile, a 55 foot custom Carolina sportfishing boat"><figcaption>Low Profile</figcaption></figure>
+  <div>
+    <h2>The boat: Low Profile</h2>
+    <p>A 55' custom Carolina sportfisherman built to run the canyons, owned and captained by Joe Trainor. Over Under Charters books the trips, and Joe and his crew put you on the fish.</p>
+    <ul class="facts">
+      <li>Boat <b>55' custom Carolina</b></li>
+      <li>Captain <b>Joe Trainor</b></li>
+      <li>Waters <b>NJ, NC and Bahamas</b></li>
+      <li>Booking <b>Over Under Charters</b></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="photos"><div class="wrap">
+  <h2>From the deck</h2>
+  <div class="strip">
+    <figure class="photo"><img src="https://njtunacharters.com/wp-content/uploads/sites/16/2023/06/nj102.jpg" alt="Offshore fishing off New Jersey" loading="lazy"><figcaption>Off the Jersey coast</figcaption></figure>
+    <figure class="photo"><img src="https://overundercharters.com/wp-content/uploads/2023/05/2474-768x576.jpg" alt="New Jersey offshore tuna fishing" loading="lazy"><figcaption>NJ offshore tuna</figcaption></figure>
+    <figure class="photo"><img src="https://overundercharters.com/wp-content/uploads/2023/05/bs25.jpg" alt="A wahoo caught off Cat Island in the Bahamas" loading="lazy"><figcaption>Wahoo off Cat Island, Bahamas</figcaption></figure>
+    <figure class="photo"><img src="https://overundercharters.com/wp-content/uploads/2023/06/bahamas-pk1.jpg" alt="Bahamas fishing trip" loading="lazy"><figcaption>Bahamas trips</figcaption></figure>
+  </div>
+  <div class="how">
+    <div><h3>1. Request</h3><p>Send the form or call with your dates and group size.</p></div>
+    <div><h3>2. Confirm</h3><p>We confirm the date and take a deposit to hold it.</p></div>
+    <div><h3>3. Fish</h3><p>Meet Joe and the crew at the dock and head for the canyon.</p></div>
+  </div>
+</div></section>
+
+<section class="band book" id="book"><div class="wrap">
+  <div>
+    <h2>Request your trip</h2>
+    <p>Tell us your dates, group size and what you want to catch. We reply fast, by text or phone.</p>
+    <p class="contact"><a href="tel:+18666828862">866-682-8862</a></p>
+    <p>866.OUA.TUNA &middot; <a href="mailto:info@overundercharters.com">info@overundercharters.com</a></p>
+  </div>
+  <div class="formbox">
+    <iframe src="https://api.leadconnectorhq.com/widget/form/dOEB8RAyiKAM8hQvkOxg" title="Request trip info" loading="lazy"></iframe>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 Over Under Charters &middot; NJ Tuna Charters</span>
+  <span><a href="https://www.overundercharters.com">overundercharters.com</a></span>
+</div></footer>
+<script>{const y=document.querySelector('footer span');if(y)y.innerHTML=y.innerHTML.replace('2026',String(new Date().getFullYear()))}</script>
+</body>
+</html>
