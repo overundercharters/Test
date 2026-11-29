@@ -318,5 +318,6 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 const h=document.getElementById('hdr');const s=()=>h.classList.toggle('solid',scrollY>40);s();addEventListener('scroll',s,{passive:true});
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el))}else{document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'))}
 </script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="686254b581758b27dd3bfa13"></script>
 </body>
 </html>
