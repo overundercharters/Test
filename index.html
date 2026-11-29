@@ -62,6 +62,9 @@ nav a{text-decoration:none;padding:10px 0}
 .book p{color:#cfe6ea}
 .formbox{background:#fff;border-radius:14px;min-height:560px;overflow:hidden}
 .formbox iframe{width:100%;height:620px;border:0;display:block}
+.textfab{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 6px 20px rgba(0,0,0,.35);gap:8px}
+.textfab svg{width:20px;height:20px}
+@media(min-width:861px){.textfab{display:none}}
 .contact{font-size:20px;font-weight:700;margin:16px 0 4px}
 footer{background:var(--deep);color:#9fbcc5;font-size:14px;padding:28px max(5vw,16px)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -74,14 +77,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header><div class="wrap">
   <a class="logo" href="#top">NJ <span>TUNA</span> CHARTERS</a>
   <nav><a href="#trips">Trips</a><a href="#boat">The boat</a><a href="#photos">Photos</a><a href="#book">Book</a></nav>
-  <a class="btn" href="tel:+18666828862">Call 866-682-8862</a>
+  <div class="cta" style="margin:0;gap:8px"><a class="btn ghost" href="sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20">Text us</a><a class="btn" href="tel:+18666828862">Call 866-682-8862</a></div>
 </div></header>
 
 <section class="band hero" id="top"><div class="wrap">
   <div>
     <h1>Canyon tuna trips out of South Jersey</h1>
     <p>Run offshore to the canyons for yellowfin and bigeye aboard Low Profile, a 55' custom Carolina sportfisherman with captain Joe Trainor at the helm. Over Under Charters handles your booking start to finish.</p>
-    <div class="cta"><a class="btn" href="#book">Request a trip</a><a class="btn ghost" href="tel:+18666828862">866.OUA.TUNA</a></div>
+    <div class="cta"><a class="btn" href="#book">Request a trip</a><a class="btn ghost" href="sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20">Text us</a><a class="btn ghost" href="tel:+18666828862">866.OUA.TUNA</a></div>
   </div>
   <svg class="scene" viewBox="0 0 640 400" role="img" aria-label="A sportfishing boat running offshore at dawn while a tuna breaks the surface">
     <defs>
@@ -158,12 +161,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h2>Request your trip</h2>
     <p>Tell us your dates, group size and what you want to catch. We reply fast, by text or phone.</p>
     <p class="contact"><a href="tel:+18666828862">866-682-8862</a></p>
+    <p><a class="btn" href="sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20">Text us: 609-780-9890</a></p>
     <p>866.OUA.TUNA &middot; <a href="mailto:info@overundercharters.com">info@overundercharters.com</a></p>
   </div>
   <div class="formbox">
-    <iframe src="https://api.leadconnectorhq.com/widget/form/dOEB8RAyiKAM8hQvkOxg" title="Request trip info" loading="lazy"></iframe>
+    <iframe src="https://api.leadconnectorhq.com/widget/form/dOEB8RAyiKAM8hQvkOxg" style="width:100%;height:620px;border:none" id="inline-dOEB8RAyiKAM8hQvkOxg" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Request Info" data-layout-iframe-id="inline-dOEB8RAyiKAM8hQvkOxg" data-form-id="dOEB8RAyiKAM8hQvkOxg" title="Request trip info"></iframe>
+    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
   </div>
 </div></section>
+
+<a class="btn textfab" href="sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20" aria-label="Text us at 609-780-9890"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>Text us</a>
 
 <footer><div class="wrap">
   <span>&copy; 2026 Over Under Charters &middot; NJ Tuna Charters</span>
