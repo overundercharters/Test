@@ -182,8 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div style="background-image:url('https://overundercharters.com/wp-content/uploads/2023/05/lowprofile_300.jpg')"></div>
   </div>
   <div class="wrap">
-    <span class="eyebrow">Offshore canyon fishing &middot; South Jersey</span>
-    <h1>Run to the<br><em>canyon.</em><br>Hook a giant.</h1>
+    <h1><span class="eyebrow" style="display:block;font-family:Archivo,system-ui,sans-serif;line-height:1.4">NJ Tuna Charters &middot; Avalon, NJ</span>Run to the<br><em>canyon.</em><br>Hook a giant.</h1>
     <p>Leave the dock in the dark. Hit the canyon edge at sunrise. Spend the day battling bluefin, yellowfin and bigeye tuna aboard two of South Jersey's biggest sportfishing boats.</p>
     <div class="cta">
       <a class="btn" href="#book">Book your trip</a>
@@ -310,6 +309,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a class="btn ghost" href="https://api.leadconnectorhq.com/widget/bookings/half_day_booking" target="_blank" rel="noopener">Book inshore trip</a>
     </div>
     <p style="margin:6px 0 0"><a class="ratelink" href="https://overundercharters.com/fishing-charters/daily-rates/">See current rates</a> &middot; <a class="ratelink js-ask" href="#book">Questions? Ask our AI, 24/7</a></p>
+    <p style="margin:14px 0 0;color:var(--soft)">Departing Avalon Marine Center, 701 Old Avalon Blvd, Avalon, NJ 08202. All captains are USCG-licensed and the charters are commercially insured.</p>
     <p class="contact"><a href="tel:+18666828862">866-682-8862</a></p>
     <p style="color:var(--soft);margin:0 0 22px">866.OUA.TUNA &middot; <a href="mailto:info@overundercharters.com">info@overundercharters.com</a></p>
     <a class="btn" href="sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg>Text us: 609-780-9890</a>
@@ -329,8 +329,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer><div class="wrap">
   <span>&copy; <span id="yr">2026</span> Over Under Charters &middot; NJ Tuna Charters</span>
-  <span><a href="https://www.overundercharters.com">overundercharters.com</a></span>
+  <span><a href="https://www.overundercharters.com">overundercharters.com</a> &middot; <a href="https://www.facebook.com/fishOverUnder" rel="noopener" target="_blank">Facebook</a> &middot; <a href="https://www.instagram.com/fishoverunder/" rel="noopener" target="_blank">Instagram</a></span>
 </div></footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://njtunacharters.com/#business",
+  "name": "NJ Tuna Charters by Over Under Charters",
+  "url": "https://njtunacharters.com/",
+  "telephone": "+1-866-682-8862",
+  "email": "info@overundercharters.com",
+  "image": "https://overundercharters.com/wp-content/uploads/2023/06/AD631CA0-C9E6-4D00-8590-9524497AEF49.png",
+  "description": "Offshore canyon tuna charters from Avalon, NJ: 12-hour, 15-hour canyon and 22-hour overnight trips aboard OVER UNDER (54' Bertram) and LOW PROFILE (55' Custom Carolina).",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avalon Marine Center, 701 Old Avalon Blvd",
+    "addressLocality": "Avalon",
+    "addressRegion": "NJ",
+    "postalCode": "08202",
+    "addressCountry": "US"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": 39.1100, "longitude": -74.7346},
+  "areaServed": ["Avalon, NJ", "Stone Harbor, NJ", "Cape May County, NJ", "South Jersey"],
+  "sameAs": [
+    "https://www.overundercharters.com/",
+    "https://www.facebook.com/fishOverUnder",
+    "https://www.instagram.com/fishoverunder/"
+  ],
+  "parentOrganization": {"@type": "Organization", "name": "Over Under Charters", "url": "https://www.overundercharters.com/"},
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "12-Hour Offshore Tuna Trip", "touristType": "Sport fishing"}, "url": "https://overundercharters.com/fishing-charters/daily-rates/"},
+    {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "15-Hour Canyon Tuna Trip", "touristType": "Sport fishing"}, "url": "https://overundercharters.com/fishing-charters/daily-rates/"},
+    {"@type": "Offer", "itemOffered": {"@type": "TouristTrip", "name": "22-Hour Overnight Canyon Tuna Trip", "touristType": "Sport fishing"}, "url": "https://overundercharters.com/fishing-charters/daily-rates/"}
+  ]
+}
+</script>
 
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
