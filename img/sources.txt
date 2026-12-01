@@ -1,0 +1,14 @@
+# name|source URL (the workflow tries the full-size original first, then this file)
+offshore-tuna-nj|https://overundercharters.com/wp-content/uploads/2023/05/2474-768x576.jpg
+low-profile|https://overundercharters.com/wp-content/uploads/2023/05/lowprofile_300.jpg
+canyon-catch|https://overundercharters.com/wp-content/uploads/2023/06/07537EDF-C9A4-488E-ADAD-54EE1D2B63F3-768x1024.jpeg
+yellowfin-deck|https://overundercharters.com/wp-content/uploads/2023/06/11E6DB47-1AA6-4134-82BE-B58B3C217624.png
+swordfish|https://overundercharters.com/wp-content/uploads/2023/06/2B169CE1-B83C-4E1C-AAF6-4E31D01B4162.png
+bigeye|https://overundercharters.com/wp-content/uploads/2023/06/414E26AB-7A16-401F-BB8D-248C2B416A6B.png
+yellowfin-limit|https://overundercharters.com/wp-content/uploads/2023/06/56BDBFB0-5CAF-463D-BDC6-9C42084A688C.png
+tuna-jig|https://overundercharters.com/wp-content/uploads/2023/06/68378686-E5AB-4F12-BDD6-B2C9099EE7A7.png
+jumbo-bigeye|https://overundercharters.com/wp-content/uploads/2023/06/AD631CA0-C9E6-4D00-8590-9524497AEF49.png
+yellowfin|https://overundercharters.com/wp-content/uploads/2023/06/E564548C-F507-46C5-9122-65FB6BD1BCAE.png
+mako|https://overundercharters.com/wp-content/uploads/2023/06/mako.jpg
+mako-2|https://overundercharters.com/wp-content/uploads/2023/06/mako2.jpg
+over-under|https://overundercharters.com/wp-content/uploads/2025/06/Over-Under-2025-768x1024.jpg
