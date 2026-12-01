@@ -1,0 +1,2 @@
+# album-name|public share link (turn the link off after the photos are fetched)
+low-profile|https://photos.app.goo.gl/TdY5trEkNecr55SH9
