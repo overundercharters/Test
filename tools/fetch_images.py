@@ -9,7 +9,7 @@ img/share.jpg (1200x630) from the first image named in SHARE_SOURCE.
 """
 import io, json, re, sys, urllib.request
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 IMG = ROOT / "img"
@@ -44,7 +44,7 @@ def main():
                 print(f"{name}: failed {u}: {e}")
         if im is None:
             sys.exit(f"could not fetch {name}")
-        im = im.convert("RGB")
+        im = ImageOps.exif_transpose(im).convert("RGB")  # respect camera rotation
         im.thumbnail((MAX, MAX))
         im.save(IMG / f"{name}.webp", "WEBP", quality=80, method=6)
         sizes[name] = list(im.size)
