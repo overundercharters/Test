@@ -97,7 +97,7 @@ TRIPS = [
         "desc": "Private 12-hour offshore tuna charter from Avalon, NJ for up to 6. Run 40 to 60 miles out for bluefin and yellowfin and be back the same afternoon.",
         "h1": "12-hour <em>tuna</em> trip",
         "lede": "The classic South Jersey tuna run. Leave Avalon before dawn, fish the offshore grounds all morning and be back at the dock that afternoon.",
-        "img": "tuna-jig", "alt": "Tuna caught on a jig on a 12-hour NJ tuna trip",
+        "img": "nj-tuna-offshore", "alt": "Two anglers holding tuna on a 12-hour NJ tuna trip",
         "facts": [("Trip length", "About 12 hours"), ("Departs", "2 to 4 AM, Avalon"), ("Run offshore", "40 to 60 miles"),
                   ("Target", "Bluefin &amp; yellowfin"), ("Group", "Private, up to 6"), ("Back at the dock", "3 to 5 PM")],
         "intro": [
@@ -130,7 +130,7 @@ TRIPS = [
         "desc": "Private 15-hour canyon tuna charter from Avalon, NJ for up to 6. Troll the Wilmington, Baltimore and nearby canyons for yellowfin, bigeye, mahi and marlin.",
         "h1": "15-hour <em>canyon</em> trip",
         "lede": "A full day on the canyon edge. Leave in the middle of the night, hit the canyons at first light and troll the most productive water off South Jersey until mid-afternoon.",
-        "img": "yellowfin-deck", "alt": "Yellowfin tuna on deck after a 15-hour canyon trip",
+        "img": "white-marlin", "alt": "White marlin caught on a 15-hour canyon trip",
         "facts": [("Trip length", "About 15 hours"), ("Departs", "Around 2 AM, Avalon"), ("Run offshore", "70 to 85 miles"),
                   ("Target", "Yellowfin, bigeye, mahi"), ("Group", "Private, up to 6"), ("Back at the dock", "Around 5 PM")],
         "intro": [
@@ -163,7 +163,7 @@ TRIPS = [
         "desc": "Private 22-hour overnight canyon tuna charter from Avalon, NJ for up to 6. Troll the edge, chunk through the night bite and fish the sunrise for bigeye, yellowfin and swordfish.",
         "h1": "22-hour <em>overnight</em> trip",
         "lede": "The ultimate NJ tuna trip. Troll the canyon edge in the afternoon, fish through the night and be there for the sunrise bite. It's often the best shot at big bigeye, yellowfin and bluefin.",
-        "img": "jumbo-bigeye", "alt": "Jumbo bigeye tuna caught on a 22-hour overnight canyon trip",
+        "img": "swordfish-night", "alt": "Swordfish caught at night on a 22-hour overnight canyon trip",
         "facts": [("Trip length", "About 22 hours"), ("Departs", "Around noon, Avalon"), ("Run offshore", "70 to 85 miles"),
                   ("Target", "Bigeye, yellowfin, swordfish"), ("Group", "Private, up to 6"), ("Back at the dock", "Next morning")],
         "intro": [

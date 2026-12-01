@@ -50,5 +50,33 @@
  "over-under": [
   1200,
   1600
+ ],
+ "nj-tuna-offshore": [
+  1440,
+  1081
+ ],
+ "tuna-pair": [
+  1600,
+  1200
+ ],
+ "white-marlin": [
+  1600,
+  1200
+ ],
+ "dock-group-tuna": [
+  1600,
+  1200
+ ],
+ "dock-tuna-catch": [
+  1600,
+  1200
+ ],
+ "group-tuna-boat": [
+  1600,
+  1200
+ ],
+ "swordfish-night": [
+  1600,
+  1200
  ]
 }
