@@ -20,12 +20,20 @@ for line in (ROOT / "img" / "albums.txt").read_text().splitlines():
     if not line or line.startswith("#"):
         continue
     name, link = line.split("|", 1)
+    out = ROOT / "img" / "incoming" / name
+    if re.search(r"\.(jpe?g|png|webp)$", link, re.I):  # a direct image link
+        out.mkdir(parents=True, exist_ok=True)
+        n = len(list(out.glob("*"))) + 1
+        try:
+            (out / f"{n:02d}-{link.rsplit('/', 1)[1]}").write_bytes(get(link))
+        except Exception as e:
+            print("failed", link, e)
+        continue
     html = get(link).decode("utf-8", "replace")
     urls = []
     for u in re.findall(r'https://lh3\.googleusercontent\.com/pw/[A-Za-z0-9_\-]+', html):
         if u not in urls:
             urls.append(u)
-    out = ROOT / "img" / "incoming" / name
     out.mkdir(parents=True, exist_ok=True)
     print(name, len(urls), "photos")
     for i, u in enumerate(urls, 1):
