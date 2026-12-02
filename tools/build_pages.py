@@ -14,8 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://njtunacharters.com"
 RATES = "https://overundercharters.com/fishing-charters/daily-rates/"
-BOOK_OFF = "https://api.leadconnectorhq.com/widget/bookings/half_day_bookingj2hmmt"
-BOOK_IN = "https://api.leadconnectorhq.com/widget/bookings/half_day_booking"
+BOOK_OFF = "https://book.overundercharters.com/offshore"
+BOOK_IN = "https://book.overundercharters.com/inshore"
 SMS = "sms:+16097809890?&amp;body=Hi%2C%20I%27m%20interested%20in%20a%20NJ%20tuna%20trip.%20Dates%3A%20%20Group%20size%3A%20"
 TEL = "tel:+18666828862"
 ADDRESS = "Avalon Marine Center, 701 Old Avalon Blvd, Avalon, NJ 08202"
