@@ -89,8 +89,7 @@ def foot(schemas=(), page="page"):
   <span class="footlinks">{triplinks} &middot; <a href="/privacy/">Privacy</a></span>
   <span>{social}</span>
 </div></footer>
-{blocks}<script src="/assets/site.js"></script>
-<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="{C.GHL_CHAT_WIDGET}"></script>
+{blocks}<script src="/assets/site.js" data-chat="{C.GHL_CHAT_WIDGET}"></script>
 </body>
 </html>
 """
